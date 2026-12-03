@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  // Reuse strict production settings while including tests and preventing emitted files.
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "."
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts"]
+}
